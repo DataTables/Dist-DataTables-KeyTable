@@ -1,4 +1,4 @@
-/*! KeyTable 3.1.1 for DataTables
+/*! KeyTable 3.1.2 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
@@ -1050,7 +1050,7 @@ KeyTable.defaults = {
      */
     tabIndex: null
 };
-KeyTable.version = '3.1.1';
+KeyTable.version = '3.1.2';
 
 
 DataTable.KeyTable = KeyTable;
